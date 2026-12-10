@@ -720,3 +720,19 @@ footer { padding: 48px 20px 40px; }
 .hc-hero--page h1 { max-width: 22ch; }
 .hc-hero--page .hc-lead { max-width: 64ch; }
 .hc-steps li { align-content: start; }
+
+/* ===================== */
+/* TEMA DE NATAL (ligado pelo js/script.js entre as datas de TEMAS) */
+/* ===================== */
+.tema-guirlanda { position: absolute; left: 0; right: 0; top: 100%; height: 40px; pointer-events: none; }
+.tema-guirlanda .festao { width: 100%; height: 26px; display: block; }
+.tema-guirlanda span { position: absolute; top: 13px; transform: translateX(-50%); transform-origin: top center; animation: tema-balanco 4s ease-in-out infinite; }
+.tema-estrelas { position: fixed; inset: 0; pointer-events: none; z-index: 999; }
+.tema-estrelas i { position: absolute; font-style: normal; color: #e2b84b; opacity: 0; text-shadow: 0 0 6px rgba(226,184,75,.7); animation: tema-brilho 4s ease-in-out infinite; }
+@keyframes tema-brilho { 0%, 100% { opacity: 0; transform: scale(.6); } 50% { opacity: .55; transform: scale(1); } }
+@keyframes tema-balanco { 0%, 100% { rotate: -4deg; } 50% { rotate: 4deg; } }
+@media (max-width: 700px) { .tema-guirlanda .so-largo { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .tema-guirlanda span { animation: none; }
+  .tema-estrelas i { animation: none; opacity: .35; }
+}
