@@ -6,9 +6,11 @@ PulseMD significa Pulse Monitorização Domiciliar. O conceito central é regist
 
 ## O que a PulseMD faz
 
-- **Monitorização cardíaca prolongada (Holter de até 7 dias)**: registro contínuo do ritmo cardíaco por vários dias, com maior chance de flagrar arritmias intermitentes do que o Holter tradicional de 24 horas.
-- **Polissonografia domiciliar**: exame do sono realizado na casa do paciente, avaliando fluxo respiratório, esforço, saturação de oxigênio, frequência cardíaca e posição corporal.
-- **Monitorização em tempo real (HiCardi)**: dispositivo sem fios, com eletrodos convencionais de ECG, que transmite o traçado ao celular e deste para visualização remota.
+- **Monitorização cardíaca prolongada em casa (Holter de 7 dias, 14 dias ou mais)**: registro contínuo do ritmo cardíaco com o HiCardi, um aparelho sem fios colado no peito. Tem maior chance de flagrar arritmias intermitentes do que o Holter tradicional de 24 horas. O aparelho é levado até o paciente e recolhido no fim do exame. O exame é feito com pedido médico.
+- **Acompanhamento durante o exame (planos Premium e Atleta)**: nesses planos, a equipe avalia o sinal enquanto o exame acontece e, se algum traçado pedir, um médico olha na hora. No plano Atleta, o acompanhamento cobre os principais treinos da semana.
+- **Polissonografia domiciliar (ApneaLink Air)**: exame do sono feito na casa do paciente, avaliando fluxo respiratório, esforço, saturação de oxigênio, frequência cardíaca e posição corporal.
+
+Sede em Porto Alegre (RS), com atendimento em todo o Brasil. Registro no CREMERS 23321-RS. Diretor técnico: Dr. Thiago Camargo Moreira, CRM-RS 38390, RQE 31904 (Cardiologia).
 
 ## Aviso clínico importante
 
@@ -18,6 +20,8 @@ A monitorização domiciliar não substitui atendimento de urgência nem funcion
 
 - [Início](https://pulsemd.com.br/): visão geral dos serviços e cobertura nacional.
 - [Exames](https://pulsemd.com.br/exames.html): lista dos exames oferecidos.
+- [Holter em casa](https://pulsemd.com.br/holter-em-casa.html): onde fazer e como funciona o Holter em casa, em todo o Brasil, por 7, 14 dias ou mais.
+- [Monitorização para atletas](https://pulsemd.com.br/monitorizacao-atleta.html): o coração registrado nos treinos reais, com um médico avaliando todo dia no plano Atleta.
 - [Como funciona](https://pulsemd.com.br/como-funciona.html): do contato pelo WhatsApp ao laudo, os dois exames passo a passo, vídeo de instalação e cobertura nacional.
 - [Monitorização cardíaca](https://pulsemd.com.br/monitorizacao-cardiaca.html): como funciona o acompanhamento cardíaco domiciliar.
 - [Polissonografia domiciliar](https://pulsemd.com.br/polissonografia-domiciliar.html): como funciona o exame do sono em casa.
@@ -31,7 +35,7 @@ A monitorização domiciliar não substitui atendimento de urgência nem funcion
 - [Apneia do sono e fibrilação atrial](https://pulsemd.com.br/apneia-do-sono-e-fibrilacao-atrial.html): como a apneia obstrutiva do sono influencia o ritmo cardíaco e quando investigar.
 - [Recorrência de fibrilação atrial após ablação](https://pulsemd.com.br/fibrilacao-atrial-recorrencia-apos-ablacao.html): por que a arritmia pode retornar e o papel do sono nos resultados.
 - [Holter de 7 dias](https://pulsemd.com.br/holter-7-dias.html): vantagens da monitorização prolongada na investigação de arritmias.
-- [HiCardi](https://pulsemd.com.br/hicardi-monitorizacao.html): como funciona a monitorização cardíaca em tempo real.
+- [HiCardi](https://pulsemd.com.br/hicardi-monitorizacao.html): como funciona o aparelho sem fios e a transmissão do traçado.
 
 ## Contato
 
