@@ -621,6 +621,7 @@ footer { padding: 48px 20px 40px; }
 .hc-link { margin-top: auto; color: var(--cobalt); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .hc-link:hover { text-decoration-thickness: 2px; }
 @media (min-width: 700px) { .hc-exams { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .hc-exams { grid-template-columns: repeat(3, 1fr); } }
 
 /* foto + texto, assimétrico */
 .hc-split { display: grid; gap: 40px; align-items: center; }
